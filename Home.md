@@ -17,11 +17,12 @@ It will consists of two main components: front-end and back-end.
 
 * Repository: https://github.com/SanDiegoWebDevBootCamp/sangstagram-front
 * Hosting platform: Netlify
-* Domain: sangstagram.org
+* Url: https://sangstagram.netlify.com
+* Domain: sangstagram.org (TBD)
 
 # Back-end
 
 * Repository: https://github.com/SanDiegoWebDevBootCamp/sangstagram-back
 * Hosting platform: Heroku
 * API: Graphql
-
+* Endpoint: https://sangstagram-back.herokuapp.com/
