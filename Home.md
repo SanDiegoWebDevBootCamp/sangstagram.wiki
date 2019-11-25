@@ -15,13 +15,13 @@ It will consists of two main components: front-end and back-end.
 
 # Front-End
 
-Repository: https://github.com/SanDiegoWebDevBootCamp/sangstagram-front
-Hosting platform: Netlify
-Domain: sangstagram.org
+* Repository: https://github.com/SanDiegoWebDevBootCamp/sangstagram-front
+* Hosting platform: Netlify
+* Domain: sangstagram.org
 
 # Back-end
 
-Repository: https://github.com/SanDiegoWebDevBootCamp/sangstagram-back
-Hosting platform: Heroku
-API: Graphql
+* Repository: https://github.com/SanDiegoWebDevBootCamp/sangstagram-back
+* Hosting platform: Heroku
+* API: Graphql
 
