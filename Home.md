@@ -26,4 +26,4 @@ It will consists of two main components: front-end and back-end.
 * Hosting platform: Heroku
 * API: Graphql
 * Endpoint: https://sangstagram-back.herokuapp.com/
-  * Playground: https://sangstagram-back.herokuapp.com/playground
+  * Playground: https://sangstagram-back.herokuapp.com/graphql
