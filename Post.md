@@ -16,5 +16,6 @@ Post:
    "isPublic": true,
    "likes": 421,
    "datePublished": "2019 Dec 01",
+   "comments: [{comment}]
 }
 ```
