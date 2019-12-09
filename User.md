@@ -3,6 +3,7 @@
   "name": "Greyson Mills",
   "username": "Gussie_Larson73",
   "email": "Alec.Gerhold@gmail.com",
+  "avatar": "http://foo.com/avatar.jpg",
   "address": {
     "street": "Ashlynn Forest",
     "suite": "Suite 597",
